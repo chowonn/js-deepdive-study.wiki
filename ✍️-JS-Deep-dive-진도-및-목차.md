@@ -20,10 +20,6 @@
 
 
 ##  목차
-1️⃣ : 숙지하기<br>
-2️⃣ : 알아두기<br>
-3️⃣ : 훑어보기
-
 - [x] _05장_ 표현식과 문 - 1
 - [x] 06장 데이터 타입 - 1
 - [x] 07장 연산자 - 1
@@ -40,27 +36,33 @@
 - [ ] 18장 함수와 일급 객체 - 1
 - [ ] 19장 프로토타입 - 1
 - [ ] 20장 strict mode - 3 
-- [ ] 21장 strict mode - 3 
-- [ ] 22장 strict mode - 3 
-- [ ] 23장 strict mode - 3 
-- [ ] 24장 strict mode - 3 
-- [ ] 25장 strict mode - 3 
-- [ ] 26장 strict mode - 3 
-- [ ] 27장 strict mode - 3 
-- [ ] 28장 strict mode - 3 
-- [ ] 29장 strict mode - 3 
-- [ ] 30장 strict mode - 3 
-- [ ] 31장 strict mode - 3 
-- [ ] 32장 strict mode - 3 
-- [ ] 33장 strict mode - 3 
-- [ ] 34장 strict mode - 3 
-- [ ] 35장 strict mode - 3 
-- [ ] 20장 strict mode - 3 
-- [ ] 20장 strict mode - 3 
-- [ ] 20장 strict mode - 3 
-- [ ] 20장 strict mode - 3 
-- [ ] 20장 strict mode - 3 
-- [ ] 20장 strict mode - 3 
-- [ ] 20장 strict mode - 3 
-- [ ] 20장 strict mode - 3 
+- [ ] 21장 빌드인 객체 - 1 
+- [ ] 22장 this - 1 
+- [ ] 23장 실행 컨텍스트 - 1 
+- [ ] 24장 클로저 - 1 
+- [ ] 25장 클래스 - 1 
+- [ ] 26장 ES6 함수의 추가 기능 - 1 
+- [ ] 27장 배열 - 3 
+- [ ] 28장 Number - 3 
+- [ ] 29장 Math - 3 
+- [ ] 30장 Date - 3 
+- [ ] 31장 RegExp - 3 
+- [ ] 32장 String - 3 
+- [ ] 33장 7번째 데이터 타입 Symbol - 2 
+- [ ] 34장 이터러블 - 2 
+- [ ] 35장 스프레드 문법 - 1 
+- [ ] 36장 디스트럭처링 할당 - 1 
+- [ ] 37장 Set과 Map - 1 
+- [ ] 38장 브라우저의 렌더링 과정 - 1 
+- [ ] 39장 Dom - 1 
+- [ ] 40장 이벤트 - 1 
+- [ ] 41장 타이머 - 1 
+- [ ] 42장 비동기 프로그래밍 - 1 
+- [ ] 43장 Ajax - 1 
+- [ ] 44장 REST API - 1 
+- [ ] 45장 프로미스 - 1 
+- [ ] 46장 제너레이터와 async/await - 2 
+- [ ] 47장 에러 처리 - 1 
+- [ ] 48장 모듈 - 1 
+- [ ] 49장 Babel과 Webpack을 이용한 ES6+/ES.NEXT 개발 환경 구축 - 2 
 
