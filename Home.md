@@ -3,4 +3,4 @@
 [[✅ JS Deep-dive 스터디 모임 일정]]
 
 
-[[✍️JS Deep-dive 스터디 진도]]
+[[✍️JS Deep-dive 진도 및 목차]]
